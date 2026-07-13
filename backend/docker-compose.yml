@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - FRONTEND_URL=http://localhost:8081
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./logs:/app/logs
+      - ./temp:/app/temp
+    depends_on:
+      - docker-dind
+    restart: unless-stopped
+
+  docker-dind:
+    image: docker:dind
+    privileged: true
+    volumes:
+      - docker-certs-ca:/certs/client
+      - docker-certs-ca:/certs/ca
+    environment:
+      - DOCKER_TLS_CERTDIR=/certs
+    command: --storage-driver=overlay2
+
+  # Language runtime images (pre-pulled for faster execution)
+  node:
+    image: node:18-alpine
+    command: echo "Node.js runtime ready"
+
+  python:
+    image: python:3.11-alpine
+    command: echo "Python runtime ready"
+
+  gcc:
+    image: gcc:11-alpine
+    command: echo "GCC runtime ready"
+
+  openjdk:
+    image: openjdk:17-alpine
+    command: echo "Java runtime ready"
+
+  php:
+    image: php:8.2-alpine
+    command: echo "PHP runtime ready"
+
+  golang:
+    image: golang:1.21-alpine
+    command: echo "Go runtime ready"
+
+  rust:
+    image: rust:1.75-alpine
+    command: echo "Rust runtime ready"
+
+volumes:
+  docker-certs-ca:

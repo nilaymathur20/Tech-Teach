@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build output and test coverage
+dist/
+dist-ssr/
+build/
+coverage/
+*.tsbuildinfo
+
+# Tool caches
+.cache/
+.eslintcache
+.parcel-cache/
+.vite/
+.turbo/
+
+# Runtime data
+logs/
+*.log
+*.pid
+*.pid.lock
+backend/temp/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# Deployment metadata
+.netlify/
+.vercel/
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+.DS_Store
+Thumbs.db

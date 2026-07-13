@@ -1,0 +1,142 @@
+export type Messages = Record<string, string>;
+
+const en: Messages = {
+  app_name: "CodeByte",
+  nav_home: "Home",
+  nav_courses: "Courses",
+  nav_playground: "Playground",
+  nav_settings: "Settings",
+  nav_contact: "Contact",
+  hero_badge: "Start Your Coding Journey",
+  hero_title_line1: "Learn to Code,",
+  hero_title_line2: "Build the Future",
+  hero_subtitle: "Master programming with interactive lessons, hands-on projects, and instant feedback. From complete beginner to confident developer.",
+  hero_cta_primary: "Start Learning Free",
+  hero_cta_secondary: "Try Playground",
+  about_title: "About Us",
+  about_line1: "CodeByte helps you learn by building.",
+  about_point1: "Real-time guidance for faster debugging",
+  about_point2: "Project-first lessons that mirror real work",
+  about_point3: "Beautiful, accessible UI with high contrast",
+  about_point4: "Playground for trying ideas quickly",
+  stats_courses: "Courses",
+  stats_lessons: "Lessons",
+  stats_free: "Free",
+  playground_title: "Playground",
+  playground_subtitle: "Experiment with multiple programming languages in a safe, interactive environment",
+};
+
+const hi: Messages = {
+  app_name: "कोडबाइट",
+  nav_home: "होम",
+  nav_courses: "कोर्स",
+  nav_playground: "प्लेग्राउंड",
+  nav_settings: "सेटिंग्स",
+  nav_contact: "संपर्क",
+  hero_badge: "अपनी कोडिंग यात्रा शुरू करें",
+  hero_title_line1: "कोड करना सीखें,",
+  hero_title_line2: "भविष्य बनाएं",
+  hero_subtitle: "इंटरएक्टिव पाठ, प्रोजेक्ट और तत्काल प्रतिक्रिया के साथ प्रोग्रामिंग में महारत हासिल करें। बिल्कुल शुरुआती से आत्मविश्वासी डेवलपर तक।",
+  hero_cta_primary: "फ्री में सीखना शुरू करें",
+  hero_cta_secondary: "प्लेग्राउंड आज़माएँ",
+  about_title: "हमारे बारे में",
+  about_line1: "कोडबाइट आपको बनाते-बनाते सीखने में मदद करता है।",
+  about_point1: "तेज़ डिबगिंग के लिए रियल-टाइम मार्गदर्शन",
+  about_point2: "वास्तविक काम जैसा प्रोजेक्ट-फर्स्ट पाठ",
+  about_point3: "उच्च कंट्रास्ट के साथ सुंदर, सुलभ UI",
+  about_point4: "जल्दी विचार आज़माने के लिए प्लेग्राउंड",
+  stats_courses: "पाठ्यक्रम",
+  stats_lessons: "पाठ",
+  stats_free: "नि:शुल्क",
+  playground_title: "प्लेग्राउंड",
+  playground_subtitle: "कई भाषाओं में सुरक्षित, इंटरएक्टिव वातावरण में प्रयोग करें",
+};
+
+const fr: Messages = {
+  app_name: "CodeByte",
+  nav_home: "Accueil",
+  nav_courses: "Cours",
+  nav_playground: "Terrain de jeu",
+  nav_settings: "Paramètres",
+  nav_contact: "Contact",
+  hero_badge: "Commencez votre parcours de code",
+  hero_title_line1: "Apprendre à coder,",
+  hero_title_line2: "Construire l’avenir",
+  hero_subtitle: "Maîtrisez la programmation avec des leçons interactives, des projets pratiques et un retour instantané. Du grand débutant au développeur confiant.",
+  hero_cta_primary: "Commencer gratuitement",
+  hero_cta_secondary: "Essayer le terrain de jeu",
+  about_title: "À propos de nous",
+  about_line1: "CodeByte vous aide à apprendre en construisant.",
+  about_point1: "Assistance en temps réel pour déboguer plus vite",
+  about_point2: "Leçons orientées projet proches du réel",
+  about_point3: "UI belle et accessible avec fort contraste",
+  about_point4: "Terrain de jeu pour tester rapidement des idées",
+  stats_courses: "Cours",
+  stats_lessons: "Leçons",
+  stats_free: "Gratuit",
+  playground_title: "Terrain de jeu",
+  playground_subtitle: "Expérimentez plusieurs langages dans un environnement sûr et interactif",
+};
+
+import { useSettings } from "@/components/SettingsContext";
+
+const es: Messages = {
+  app_name: "CodeByte",
+  nav_home: "Inicio",
+  nav_courses: "Cursos",
+  nav_playground: "Playground",
+  nav_settings: "Configuración",
+  nav_contact: "Contacto",
+  hero_badge: "Empieza tu viaje de código",
+  hero_title_line1: "Aprende a programar,",
+  hero_title_line2: "Construye el futuro",
+  hero_subtitle: "Domina la programación con lecciones interactivas, proyectos prácticos y retroalimentación instantánea. Del principiante al desarrollador confiado.",
+  hero_cta_primary: "Comenzar gratis",
+  hero_cta_secondary: "Probar el playground",
+  about_title: "Sobre nosotros",
+  about_line1: "CodeByte te ayuda a aprender construyendo.",
+  about_point1: "Guía en tiempo real para depurar más rápido",
+  about_point2: "Lecciones orientadas a proyectos como en la vida real",
+  about_point3: "UI bonita y accesible con alto contraste",
+  about_point4: "Playground para probar ideas rápidamente",
+  stats_courses: "Cursos",
+  stats_lessons: "Lecciones",
+  stats_free: "Gratis",
+  playground_title: "Playground",
+  playground_subtitle: "Experimenta con varios lenguajes en un entorno seguro e interactivo",
+};
+
+const de: Messages = {
+  app_name: "CodeByte",
+  nav_home: "Startseite",
+  nav_courses: "Kurse",
+  nav_playground: "Spielwiese",
+  nav_settings: "Einstellungen",
+  nav_contact: "Kontakt",
+  hero_badge: "Starte deine Coding-Reise",
+  hero_title_line1: "Programmieren lernen,",
+  hero_title_line2: "die Zukunft bauen",
+  hero_subtitle: "Meistere Programmierung mit interaktiven Lektionen, Praxisprojekten und sofortigem Feedback. Vom Anfänger zum selbstbewussten Entwickler.",
+  hero_cta_primary: "Kostenlos starten",
+  hero_cta_secondary: "Spielwiese ausprobieren",
+  about_title: "Über uns",
+  about_line1: "CodeByte hilft dir, durch Bauen zu lernen.",
+  about_point1: "Echtzeit-Hilfe für schnelleres Debuggen",
+  about_point2: "Projektorientierte Lektionen wie in der Praxis",
+  about_point3: "Schöne, barrierefreie UI mit hohem Kontrast",
+  about_point4: "Spielwiese, um Ideen schnell zu testen",
+  stats_courses: "Kurse",
+  stats_lessons: "Lektionen",
+  stats_free: "Kostenlos",
+  playground_title: "Spielwiese",
+  playground_subtitle: "Experimentiere mit mehreren Sprachen in einer sicheren, interaktiven Umgebung",
+};
+
+const dictionaries: Record<string, Messages> = { en, hi, fr, es, de };
+
+export function useI18n() {
+  const { language } = useSettings();
+  const messages = dictionaries[language] || dictionaries.en;
+  const t = (key: keyof typeof en): string => messages[key] || dictionaries.en[key];
+  return { t };
+}
